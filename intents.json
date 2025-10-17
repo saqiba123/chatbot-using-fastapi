@@ -1,0 +1,22 @@
+[ 
+  { 
+    "intent": "greeting", 
+    "patterns": ["hi", "hello", "hey", "good morning"], 
+    "responses": ["Hello! How can I help you today?"] 
+  }, 
+  { 
+    "intent": "order_status", 
+    "patterns": ["where is my order", "track my order", "order status"], 
+    "responses": ["Please share your order ID to check status."] 
+  }, 
+  { 
+    "intent": "thanks", 
+    "patterns": ["thanks", "thank you"], 
+    "responses": ["You’re welcome!"] 
+  }, 
+  { 
+    "intent": "goodbye", 
+    "patterns": ["bye", "see you", "goodbye"], 
+    "responses": ["Goodbye! Have a nice day!"] 
+  } 
+] 
